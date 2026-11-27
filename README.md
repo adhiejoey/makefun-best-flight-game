@@ -1,8 +1,8 @@
 # Dawn Valley Run
 
-[![Make the best flight game](https://make.fun/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
-[![Rank](https://make.fun/best-flight-game-20261126-0057/adhiejoey/makefun-best-flight-game/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
-[![Reward](https://make.fun/best-flight-game-20261126-0057/adhiejoey/makefun-best-flight-game/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![Make the best flight game](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![Rank](https://make.fun/badge/best-flight-game-20261126-0057/adhiejoey/makefun-best-flight-game/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![Reward](https://make.fun/badge/best-flight-game-20261126-0057/adhiejoey/makefun-best-flight-game/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
 
 A bush plane at dawn in a snowy mountain valley. Fly through five rings,
 then line up on a short mountain runway and land — with fuel, flaps and a
